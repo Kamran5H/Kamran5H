@@ -14,7 +14,7 @@ Quaid-i-Azam University, Islamabad, Pakistan
 
 I study energy materials and build software that makes research and everyday work easier. My work connects **electrocatalysis**, **computational chemistry**, and **practical tools built with Python and JavaScript**.
 
-**[Portfolio](https://kamranashraf.is-a.dev)** · **[Public CV](https://kamranashraf.is-a.dev/cv/KAMRAN-ASHRAF-CV.pdf)** · **[Get in touch](#lets-connect)**
+**[Portfolio](https://kamranashraf.is-a.dev/)** · **[Public CV](https://kamranashraf.is-a.dev/cv/KAMRAN-ASHRAF-CV.pdf)** · **[Get in touch](#lets-connect)**
 
 [Selected work](#selected-work) · [Project directory](#project-directory) · [In the lab](#in-the-lab) · [Toolkit](#toolkit)
 
@@ -95,7 +95,7 @@ A daily focus queue, task rollover, journal entries, and completion rewards shar
 
 
 **Community project — [QAU Kalam](https://qaukalam.me)**<br>
-A platform for student conversations, mentorship, and campus information at Quaid-i-Azam University. More context in my [portfolio case study](https://kamranashraf.is-a.dev).
+A platform for student conversations, mentorship, and campus information at Quaid-i-Azam University. More context in my [portfolio case study](https://kamranashraf.is-a.dev/).
 
 ## Project directory
 
@@ -151,9 +151,9 @@ A curated collection of research tools, desktop utilities, and experiments. Expa
 
 ## In the lab
 
-My ongoing MPhil research explores **Ce-doped NiCo metal–organic frameworks for electrocatalysis**, with oxygen and hydrogen evolution as the water-splitting reactions of interest. I work under **Prof. Dr. Safeer Ahmed** at Quaid-i-Azam University.
+My MPhil thesis at Quaid-i-Azam University, *Tuning the Electrocatalytic Activity of NiCo-MOF through Cerium Redox Couple for Zn-Air Battery: A DFT Study*, uses **spin-polarised DFT+U in Quantum ESPRESSO** to ask how cerium changes the oxygen evolution reaction (OER) on NiCo metal–organic frameworks. I work under **Prof. Dr. Safeer Ahmed**, with **Dr. Zahid Rashid** as co-supervisor.
 
-Alongside this, I use **DFT workflows in Quantum ESPRESSO** to investigate electronic structure and adsorption energetics, connecting atomistic questions with experimental chemistry.
+I build periodic slab models (about 76 atoms) of pristine and Ce-modified NiCo-MOF with bare, \*OH and \*O sites, run PBE + Grimme D3 with Hubbard U on Ni 3d, Co 3d and Ce 4f, and turn the energies into OER free-energy diagrams. Python scripts handle input generation, convergence tracking and post-processing; XCrySDen handles structure visuals.
 
 <details>
 <summary>Research interests & earlier work</summary>
@@ -162,7 +162,7 @@ Alongside this, I use **DFT workflows in Quantum ESPRESSO** to investigate elect
 - **Undergraduate projects, University of the Punjab:** green-synthesized CaO nanoparticles for dye degradation and urea sensing; Cu-supported titanium oxide catalysts for methyl orange degradation.
 - **Research practice:** LaTeX, reproducible figures, spectroscopy, and tools for literature discovery and citation exports.
 
-[Research overview & public CV →](https://kamranashraf.is-a.dev) · [ORCID](https://orcid.org/0009-0003-2997-2954)
+[Research overview & public CV →](https://kamranashraf.is-a.dev/) · [ORCID](https://orcid.org/0009-0003-2997-2954)
 
 </details>
 
@@ -170,10 +170,11 @@ Alongside this, I use **DFT workflows in Quantum ESPRESSO** to investigate elect
 
 | Field | Tools I work with |
 | :-- | :-- |
-| Research | Quantum ESPRESSO · DFT · Electrochemistry · UV–Vis / IR · Origin |
+| Computational chemistry | Quantum ESPRESSO · spin-polarised DFT+U · Grimme D3 · slab models · OER free-energy analysis · XCrySDen |
+| Lab & analysis | Electrochemistry (PalmSens potentiostat) · UV–Vis / IR · Origin · LaTeX |
 | Scientific computing | Python · NumPy / SciPy · SQLite · Literature APIs |
 | Web & desktop | JavaScript / TypeScript · React / Next.js · FastAPI · Electron |
-| Automation & delivery | Playwright · Chrome Manifest V3 · GitHub Actions · Azure |
+| AI & automation | AI agents built with Google Antigravity · LLM APIs · prompt engineering · Playwright scraping · Chrome Manifest V3 · GitHub Actions |
 
 <details>
 <summary>On GitHub · activity & contribution artwork</summary>
@@ -201,6 +202,6 @@ The card below uses public repository data and the publicly visible contribution
 Interested in chemistry research, scientific software, or a thoughtful automation project? Share the question you are working on.
 
 **[chkamran32b@gmail.com](mailto:chkamran32b@gmail.com)**<br>
-[Email](mailto:chkamran32b@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kamran-ashraf-762a21363/) · [ORCID](https://orcid.org/0009-0003-2997-2954) · [Portfolio](https://kamranashraf.is-a.dev)
+[Email](mailto:chkamran32b@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kamran-ashraf-762a21363/) · [ORCID](https://orcid.org/0009-0003-2997-2954) · [Portfolio](https://kamranashraf.is-a.dev/)
 
 <sub>From a question in the lab to a useful tool on the desk.</sub>

@@ -1,7 +1,7 @@
 """Curated public projects used by the profile, not every repository."""
 
 USER = "Kamran5H"
-PORTFOLIO = "https://kamranashraf.is-a.dev"
+PORTFOLIO = "https://kamranashraf.is-a.dev/"
 CONTACTS = {
     "Email": "mailto:chkamran32b@gmail.com",
     "LinkedIn": "https://www.linkedin.com/in/kamran-ashraf-762a21363/",
