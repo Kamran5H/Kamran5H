@@ -103,7 +103,7 @@ A curated collection of research tools, desktop utilities, and experiments. Expa
 
 
 <details>
-<summary><b>Computational chemistry</b> · 1 projects</summary>
+<summary><b>Computational chemistry</b> · 1 project</summary>
 
 - **[qe-oer-toolkit](https://github.com/Kamran5H/qe-oer-toolkit)** — Quantum ESPRESSO DFT+U slab decks, pw.x output checks and OER free-energy analysis.
 

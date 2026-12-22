@@ -50,7 +50,7 @@ def build() -> str:
             for repo, summary in projects
         )
         groups.append(f"""<details>
-<summary><b>{title}</b> · {len(projects)} projects</summary>
+<summary><b>{title}</b> · {len(projects)} project{'' if len(projects) == 1 else 's'}</summary>
 
 {rows}
 
