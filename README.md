@@ -103,6 +103,14 @@ A curated collection of research tools, desktop utilities, and experiments. Expa
 
 
 <details>
+<summary><b>Computational chemistry</b> · 1 projects</summary>
+
+- **[qe-oer-toolkit](https://github.com/Kamran5H/qe-oer-toolkit)** — Quantum ESPRESSO DFT+U slab decks, pw.x output checks and OER free-energy analysis.
+
+</details>
+
+
+<details>
 <summary><b>Research & writing</b> · 2 projects</summary>
 
 - **[ReviewForge](https://github.com/Kamran5H/ReviewForge)** — Config-driven workflows for academic review writing.

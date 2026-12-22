@@ -33,6 +33,9 @@ PROJECTS = [
 ]
 
 DIRECTORY = {
+    "Computational chemistry": [
+        ("qe-oer-toolkit", "Quantum ESPRESSO DFT+U slab decks, pw.x output checks and OER free-energy analysis."),
+    ],
     "Research & writing": [
         ("ReviewForge", "Config-driven workflows for academic review writing."),
         ("ResearchDaybook", "An offline research journal in a single HTML file."),
